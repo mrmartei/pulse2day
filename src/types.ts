@@ -18,6 +18,10 @@ export interface NewsArticle {
   likes: number;
   isBreaking?: boolean;
   featuredCreatorId?: string;
+  seoTitle?: string;
+  seoDescription?: string;
+  seoKeywords?: string[];
+  imageAlt?: string;
 }
 
 export interface ContentCreator {

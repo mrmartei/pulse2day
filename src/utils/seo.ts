@@ -302,18 +302,25 @@ function buildArticleSeo(article: NewsArticle, baseUrl: string): RouteSeoData {
   const cleanBase = stripTrailingSlash(baseUrl);
   const canonicalUrl = `${cleanBase}/article/${article.id}`;
   const ogImage = toAbsoluteUrl(article.imageUrl, cleanBase);
-  const title = `${article.title} — GhPulse`;
-  const description = article.summary;
+  const title = `${article.seoTitle ?? article.title} | GhPulse`;
+  const description = article.seoDescription ?? article.summary;
+  const isoDate = Number.isNaN(Date.parse(article.publishedAt))
+    ? undefined
+    : new Date(article.publishedAt).toISOString();
 
   const jsonLd = {
     '@context': 'https://schema.org',
     '@graph': [
       {
         '@type': 'NewsArticle',
-        headline: article.title,
-        description: article.summary,
-        image: [ogImage],
+        headline: article.seoTitle ?? article.title,
+        description,
+        image: [{ '@type': 'ImageObject', url: ogImage, caption: article.imageAlt ?? article.title }],
         articleSection: article.category,
+        keywords: article.seoKeywords?.join(', '),
+        inLanguage: 'en-GH',
+        datePublished: isoDate,
+        dateModified: isoDate,
         author: {
           '@type': 'Person',
           name: article.author,
@@ -321,6 +328,14 @@ function buildArticleSeo(article: NewsArticle, baseUrl: string): RouteSeoData {
         publisher: buildPublisherSchema(cleanBase),
         mainEntityOfPage: canonicalUrl,
         url: canonicalUrl,
+        about: [
+          { '@type': 'Thing', name: 'Plexlink', url: 'https://www.plexlink.site/' },
+          { '@type': 'Thing', name: 'NFC business cards' },
+        ],
+        mentions: [
+          { '@type': 'Person', name: 'Mr Martei', url: `${cleanBase}/creator/mr-martei` },
+          { '@type': 'Person', name: 'Delppy', url: `${cleanBase}/creator/delppy` },
+        ],
       },
       {
         '@type': 'BreadcrumbList',
@@ -347,7 +362,7 @@ function buildArticleSeo(article: NewsArticle, baseUrl: string): RouteSeoData {
     <article>
       <h1>${escapeHtml(article.title)}</h1>
       <p>By ${escapeHtml(article.author)} | ${escapeHtml(article.channel)} | ${escapeHtml(article.category)} | ${escapeHtml(article.readTime)}</p>
-      <img src="${escapeHtml(ogImage)}" alt="${escapeHtml(article.title)}" />
+      <img src="${escapeHtml(ogImage)}" alt="${escapeHtml(article.imageAlt ?? article.title)}" />
       <p>${escapeHtml(article.summary)}</p>
       ${featuredCreatorLink}
       ${markdownParagraphsToHtml(article.content)}

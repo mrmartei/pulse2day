@@ -12,10 +12,10 @@ export const NEWS_ARTICLES: NewsArticle[] = [
   {
     id: 'art-plexlink',
     title: 'Plexlink Launches in Ghana: Founder Mr Martei Unveils Smart NFC Networking & Link-in-Bio Platform',
-    summary: 'Built and founded by Ghanaian tech creator, software engineer, and Lumen Studios CEO Mr Martei (Justice Martei Mamah), Plexlink introduces a next-generation link-in-bio and digital contact card sharing platform with custom NFC products for instant, frictionless networking.',
-    content: `ACCRA, GHANA — In an era where traditional paper business cards are rapidly becoming obsolete, Ghanaian tech creator, software engineer, and Founder & CEO of Lumen Studios [Mr Martei](/creator/mr-martei) (Justice Martei Mamah) has officially launched Plexlink (https://www.plexlink.site/), an all-in-one link-in-bio tool and smart contact sharing networking platform tailored for modern African creators, entrepreneurs, and business professionals.
+    summary: 'Built and founded by Ghanaian tech creators Mr Martei (Justice Martei Mamah), Lumen Studios CEO, and Delppy, Plexlink introduces a next-generation link-in-bio and digital contact card sharing platform with custom NFC products for instant, frictionless networking.',
+    content: `ACCRA, GHANA — In an era where traditional paper business cards are rapidly becoming obsolete, Ghanaian tech creator, software engineer, and Founder & CEO of Lumen Studios [Mr Martei](/creator/mr-martei) (Justice Martei Mamah) has officially launched Plexlink (https://www.plexlink.site/), an all-in-one link-in-bio tool and smart contact sharing networking platform tailored for modern African creators, entrepreneurs, and business professionals. Plexlink was founded by [Mr Martei](/creator/mr-martei) and [Delppy](/creator/delppy).
 
-Unlike traditional internet service providers or fiber utilities, Plexlink operates at the cutting edge of personal branding, smart contact card sharing, and professional networking. The platform combines a customizable, high-speed digital link-in-bio profile with sleek physical NFC (Near Field Communication) smart cards, tags, and stickers. With a single tap of a Plexlink NFC product against any modern smartphone, users can instantly share their contact card (vCard), social media links, portfolio showcases, WhatsApp messaging channel, and mobile money payment details—without requiring the recipient to download any external app.
+Plexlink operates at the cutting edge of personal branding, smart contact card sharing, and professional networking. The platform combines a customizable, high-speed digital link-in-bio profile with sleek physical NFC (Near Field Communication) smart cards, tags, and stickers. With a single tap of a Plexlink NFC product against any modern smartphone, users can instantly share their contact card (vCard), social media links, portfolio showcases, WhatsApp messaging channel, and mobile money payment details—without requiring the recipient to download any external app.
 
 "Networking in Ghana and across Africa has historically relied on paper cards that get lost, thrown away, or quickly outdated," explained Lumen Studios Founder & CEO and Plexlink architect [Mr Martei](/creator/mr-martei) during the launch in Accra. "We built Plexlink from the ground up to empower African creatives, corporate executives, and startup founders with an intelligent digital identity. Whenever your phone number, social handle, or portfolio changes, your Plexlink profile automatically updates in real-time."
 
@@ -31,14 +31,18 @@ Early beta testers among Ghanaian tech creators, real estate agencies in Airport
     channel: 'Channel One TV',
     author: 'Efua Mensah',
     publishedAt: 'Nov 26, 2026',
-    imageUrl: '/assets/aistudio/PlexLink_rr_570f6f4f.png',
+    imageUrl: '/assets/plexlink-banner.png',
+    imageAlt: 'PlexLink — networking made easy. Smart NFC networking and link-in-bio platform from Ghana',
     articleBodyImage: 'https://i.ytimg.com/vi/QZYg94MzPQA/hqdefault.jpg',
     articleBodyCaption: 'Product Demo: Founder Mr Martei demonstrating Plexlink contactless NFC networking & mobile dashboard in action',
     readTime: '4 min read',
     views: 18500,
     likes: 1640,
     isBreaking: true,
-    featuredCreatorId: 'mr-martei'
+    featuredCreatorId: 'mr-martei',
+    seoTitle: 'Plexlink Launches in Ghana: Smart NFC Business Cards & Link-in-Bio',
+    seoDescription: 'Plexlink, founded by Mr Martei and Delppy, launches in Ghana with NFC smart cards and a link-in-bio profile. GHS 300 one-time pricing, no app needed.',
+    seoKeywords: ['Plexlink', 'Plexlink Ghana', 'NFC business card Ghana', 'link in bio Ghana', 'smart business card Ghana', 'digital business card Ghana', 'Mr Martei', 'Delppy', 'Lumen Studios', 'contactless networking Africa']
   },
 
   // === GRID ARTICLES (24 Cards = 8 Balanced Rows of 3 on Desktop, 12 Rows of 2 on Tablet) ===
