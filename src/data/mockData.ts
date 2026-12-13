@@ -795,7 +795,7 @@ In recognition of his impactful digital presence, Meta selected Dessy Ocean in M
     },
     profileArticle: `Wazz is the co-creator and dynamic co-host of Bytes Unlocked (@BYTESUNLOCKED), one of Ghana's most engaging collaborative tech YouTube channels, operated alongside fellow creator Delppy.
 
-With 571 published videos and over 3.04 million collective views on YouTube (18.6K subscribers), alongside 88,800 followers on Instagram (@wazzhimself) and 86,200 on TikTok (@wazzhimself), Wazz breaks down honest smartphone durability tests, foldable screens, audio earbuds, and day-to-day gadget reliability with unmatched authenticity.`,
+With 588 videos on the shared Bytes Unlocked YouTube channel (18.6K subscribers, co-run with Delppy), alongside 88,800 followers on Instagram (@wazzhimself) and 86,200 on TikTok (@wazzhimself), Wazz breaks down honest smartphone durability tests, foldable screens, audio earbuds, and day-to-day gadget reliability with unmatched authenticity.`,
     stats: {
       instagramFollowers: '88.8K',
       tiktokFollowers: '86.2K',
