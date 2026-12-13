@@ -40,9 +40,9 @@ Early beta testers among Ghanaian tech creators, real estate agencies in Airport
     likes: 1640,
     isBreaking: true,
     featuredCreatorId: 'mr-martei',
-    seoTitle: 'Plexlink Launches in Ghana: Smart NFC Business Cards & Link-in-Bio',
-    seoDescription: 'Plexlink, founded by Mr Martei and Delppy, launches in Ghana with NFC smart cards and a link-in-bio profile. GHS 300 one-time pricing, no app needed.',
-    seoKeywords: ['Plexlink', 'Plexlink Ghana', 'NFC business card Ghana', 'link in bio Ghana', 'smart business card Ghana', 'digital business card Ghana', 'Mr Martei', 'Delppy', 'Lumen Studios', 'contactless networking Africa']
+    seoTitle: 'Plexlink Ghana: NFC Smart Business Cards and Link-in-Bio Launch',
+    seoDescription: 'Plexlink launches in Ghana with NFC smart cards and a link-in-bio page that shares your contact details, social links and portfolio with one tap.',
+    seoKeywords: ['Plexlink', 'Plexlink Ghana', 'NFC business card Ghana', 'link in bio Ghana', 'digital business card Ghana', 'contactless networking Ghana', 'smart business card Ghana']
   },
 
   // === GRID ARTICLES (24 Cards = 8 Balanced Rows of 3 on Desktop, 12 Rows of 2 on Tablet) ===
