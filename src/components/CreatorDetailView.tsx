@@ -265,13 +265,15 @@ export const CreatorDetailView: React.FC<CreatorDetailViewProps> = ({ creator, p
                 <div className="text-lg font-bold text-slate-900 font-mono">{creator.stats.pinterestFollowers}</div>
               </div>
             )}
-            <div>
-              <span className="text-[10px] uppercase font-bold text-slate-400">Engagement Rate</span>
-              <div className="text-lg font-bold text-emerald-600 font-mono flex items-center space-x-1">
-                <TrendingUp className="w-4 h-4" />
-                <span>{creator.stats.engagementRate}</span>
+            {creator.stats.engagementRate && (
+              <div>
+                <span className="text-[10px] uppercase font-bold text-slate-400">Engagement Rate</span>
+                <div className="text-lg font-bold text-emerald-600 font-mono flex items-center space-x-1">
+                  <TrendingUp className="w-4 h-4" />
+                  <span>{creator.stats.engagementRate}</span>
+                </div>
               </div>
-            </div>
+            )}
           </div>
 
           {creator.brandPartners && creator.brandPartners.length > 0 && (

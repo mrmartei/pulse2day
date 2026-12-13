@@ -1151,6 +1151,28 @@ On November 21, 2026, Chef Abbys was honoured with the prestigious Young Achieve
       instagram: 'https://www.instagram.com/chefabbys/',
       youtube: 'https://www.youtube.com/@chefabbys'
     }
+  },
+  {
+    id: 'nahnah-yaw',
+    name: 'Nana Yaw (Nahnah Yaw)',
+    realName: 'Nana Yaw',
+    handle: '@nahnah_yaw',
+    platform: 'TikTok',
+    category: 'Tech & Culture',
+    status: 'Established',
+    subscribers: '453.1K TikTok Followers',
+    avatar: '',
+    bannerImage: '',
+    articleBodyImage: '',
+    bio: 'Nana Yaw (@nahnah_yaw) is a Ghanaian tech creator covering tech, reviews, and AI development on TikTok, with 453.1K followers and 3M likes.',
+    profileArticle: `Nana Yaw, known on TikTok as Nahnah Yaw (@nahnah_yaw), is a Ghanaian tech creator focused on tech reviews, AI development, and Android and side-hustle tutorials. His TikTok profile shows 453.1K followers and 3M total likes, with playlists including AI tutorials, Android tips, collabs, and side-hustle content.`,
+    stats: {
+      tiktokFollowers: '453.1K'
+    },
+    socialLinks: {
+      tiktok: 'https://www.tiktok.com/@nahnah_yaw',
+      website: 'https://linktr.ee/nahnah_Yahw'
+    }
   }
 ];
 

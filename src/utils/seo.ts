@@ -218,7 +218,7 @@ function buildCreatorSeo(creator: ContentCreator, baseUrl: string): RouteSeoData
     creator.stats.facebookFollowers ? `<li>Facebook: ${escapeHtml(creator.stats.facebookFollowers)}</li>` : '',
     creator.stats.threadsFollowers ? `<li>Threads: ${escapeHtml(creator.stats.threadsFollowers)}</li>` : '',
     creator.stats.pinterestFollowers ? `<li>Pinterest: ${escapeHtml(creator.stats.pinterestFollowers)}</li>` : '',
-    `<li>Engagement Rate: ${escapeHtml(creator.stats.engagementRate)}</li>`,
+    creator.stats.engagementRate ? `<li>Engagement Rate: ${escapeHtml(creator.stats.engagementRate)}</li>` : '',
   ]
     .filter(Boolean)
     .join('');
