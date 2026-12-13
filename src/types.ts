@@ -55,7 +55,7 @@ export interface ContentCreator {
     snapchatFollowers?: string;
     threadsFollowers?: string;
     pinterestFollowers?: string;
-    engagementRate: string;
+    engagementRate?: string;
   };
   brandPartners?: string[];
   socialLinks: {
