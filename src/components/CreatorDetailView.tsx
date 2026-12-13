@@ -101,15 +101,16 @@ export const CreatorDetailView: React.FC<CreatorDetailViewProps> = ({ creator, p
                 </span>
                 <h3 className="font-bold text-base text-white">Founder & CEO of Lumen Studios • Founder of Plexlink</h3>
                 <p className="text-xs text-slate-300 max-w-xl leading-relaxed">
-                  Lumen Studios builds creative digital products & media, while Plexlink offers link-in-bio profiles, digital contact sharing, and custom NFC cards (GHS 300 / GHS 450).
+                  Lumen Studios builds creative digital products & media, while Plexlink offers link-in-bio profiles, digital contact sharing, and custom NFC cards (GHS 200 / GHS 450).
                 </p>
               </div>
               <a
-                href="/article/art-plexlink"
-                onClick={(e) => handleSpaLinkClick(e, '/article/art-plexlink')}
+                href="https://www.plexlink.site/"
+                target="_blank"
+                rel="noopener noreferrer"
                 className="bg-red-700 hover:bg-red-800 text-white text-xs font-bold px-4 py-2.5 rounded transition shadow-sm inline-flex items-center space-x-1.5 whitespace-nowrap self-stretch sm:self-auto justify-center"
               >
-                <span>Read Plexlink Launch Story →</span>
+                <span>Visit plexlink.site →</span>
               </a>
             </div>
           )}
