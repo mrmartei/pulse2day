@@ -564,11 +564,11 @@ Source attribution: Graphic Online (November 24, 2026).`,
     summary: 'Ghanaian tech influencers including Delppy, Rick Aqua, Dessy Ocean, Wazz, Clifford Scott, and Mr Martei are driving mass digital literacy and gadget literacy across West Africa.',
     content: `ACCRA — Ghana's technology ecosystem is experiencing an unprecedented surge in digital content creation, propelled by a dynamic cohort of tech reviewers, hardware testers, and product creators who demystify technology for millions across the continent.
 
-Leading the movement is [Delppy](/creator/delppy) (Emmanuel Obuobi Fianko, @delppy1_), whose 293.6K TikTok and 231K Instagram followers turn to him for cybersecurity education, real-world smartphone benchmarks, and AI tools. Alongside Delppy is [Wazz](/creator/wazz) (@onetruewazz, 480K on Instagram and 85.6K on TikTok), with whom he co-hosts the acclaimed YouTube tech show Bytes Unlocked (@BYTESUNLOCKED, 18.3K subscribers).
+Leading the movement is [Delppy](/creator/delppy) (Emmanuel Obuobi Fianko, @delppy1_), whose 294K TikTok and 231K Instagram followers turn to him for cybersecurity education, real-world smartphone benchmarks, and AI tools. Alongside Delppy is [Wazz](/creator/wazz) (@onetruewazz, 480K on Instagram and 86.2K on TikTok), with whom he co-hosts the acclaimed YouTube tech show Bytes Unlocked (@BYTESUNLOCKED, 18.3K subscribers).
 
-Visual aesthetics and cinematic production are championed by [Rick Aqua](/creator/rick-aqua) (Patrick Acquah, @rick_aqua), whose crisp smartphone shootouts reach 162K Instagram followers, 47.2K YouTube subscribers (with over 11.16 million total views), and 23.2K on TikTok. Meanwhile, [Dessy Ocean](/creator/dessy-ocean) (Desmond Ofori Appiah, @dessy_ocean) commands 293.2K TikTok followers and 156K on Instagram, having been selected by Meta in May 2024 to promote Meta's AI technologies in Ghana.
+Visual aesthetics and cinematic production are championed by [Rick Aqua](/creator/rick-aqua) (Patrick Acquah, @rick_aqua), whose crisp smartphone shootouts reach 162K Instagram followers, 47.2K YouTube subscribers (with over 11.16 million total views), and 466.7K on TikTok. Meanwhile, [Dessy Ocean](/creator/dessy-ocean) (Desmond Ofori Appiah, @dessy_ocean) commands 292.6K TikTok followers and 156K on Instagram, having been selected by Meta in May 2024 to promote Meta's AI technologies in Ghana.
 
-Younger creators are also making monumental strides: [Clifford Scott](/creator/clifford-scott) (@cliffordscott_), known as CoolTechie, has built a following of 150K on TikTok and 46.4K on YouTube with student-friendly software guides and desk setup inspiration. Bridging local language gaps, [Kwabena Boateng](/creator/selorm-tech) of Tech In Twi (@TechInTwi) educates 190,000 YouTube subscribers and 146,000+ Facebook followers in the Twi language.
+Younger creators are also making monumental strides: [Clifford Scott](/creator/clifford-scott) (@lordscott999), known as CoolTechie, has built a following of 148K on TikTok and 46.4K on YouTube with student-friendly software guides and desk setup inspiration. Bridging local language gaps, [Kwabena Boateng](/creator/selorm-tech) of Tech In Twi (@TechInTwi) educates 190,000 YouTube subscribers and 146,000+ Facebook followers in the Twi language.
 
 And proving that creators can also build tangible hardware and software products, [Mr Martei](/creator/mr-martei) (Justice Martei Mamah, Founder & CEO of Lumen Studios, @mr.martei — 41.4K+ combined reach across 16.4K primary Instagram @mr.marteii, 9.1K TikTok @mr.martei, 7.4K secondary Instagram @mr.martei, 6K Snapchat, 2.4K Facebook, and 142 YouTube) has built and launched Plexlink, Ghana's premier smart NFC business card and link-in-bio platform, alongside commercial collaborations with partners such as Oraimo Ghana, Syinix Ghana, QCY Ghana, Wolevo, Numero eSIM, and Bisame App. Together, these creators are cementing Ghana as West Africa's most vibrant digital storytelling sandbox.`,
     category: 'Tech',
@@ -689,9 +689,9 @@ In addition to Plexlink and Lumen Studios, Mr Martei developed the widely used "
     },
     profileArticle: `Emmanuel Obuobi Fianko, widely known across Africa as Delppy, is a leading Ghanaian technology content creator, cybersecurity educator, AI advocate, and digital strategist. He is the founder of the tech news portal Delppy.com and co-host of the popular Bytes Unlocked YouTube channel alongside Wazz.
 
-Delppy commands a combined reach of over 570K+ tech enthusiasts, including 293.6K followers on his primary TikTok account (@delppy1_) alongside 27.9K on his secondary account (@delppy_), 231K followers on Instagram, and 18.3K subscribers on Bytes Unlocked. A featured speaker at the Pan-African AI Summit, Delppy delivers real-world performance tests and cybersecurity advice tailored to African power and network environments.`,
+Delppy commands a combined reach of over 570K+ tech enthusiasts, including 294K followers on his primary TikTok account (@delppy1_) alongside 27.9K on his secondary account (@delppy_), 231K followers on Instagram, and 18.3K subscribers on Bytes Unlocked. A featured speaker at the Pan-African AI Summit, Delppy delivers real-world performance tests and cybersecurity advice tailored to African power and network environments.`,
     stats: {
-      tiktokFollowers: '293.6K',
+      tiktokFollowers: '294K',
       instagramFollowers: '231K',
       youtubeSubscribers: '18.3K',
       engagementRate: '9.6%'
@@ -724,17 +724,17 @@ Delppy commands a combined reach of over 570K+ tech enthusiasts, including 293.6
     },
     profileArticle: `Patrick Acquah, professionally stylized as Rick Aqua, has redefined technology review videography in West Africa. With studio-grade cinematography, innovative lighting, and intricate sound design, Rick Aqua produces gadget reviews that set the visual benchmark for African creators.
 
-His YouTube channel (@RickAqua) hosts over 606 meticulously crafted videos with more than 11.16 million total channel views and 47.2K subscribers. Across social media, he connects with 162K followers on Instagram (@rick_aqua) and 23.2K on TikTok, presenting in-depth camera shootouts, daily-driver durability tests, and smart home gadget reviews.`,
+His YouTube channel (@RickAqua) hosts over 606 meticulously crafted videos with more than 11.16 million total channel views and 47.2K subscribers. Across social media, he connects with 162K followers on Instagram (@rick_aqua) and 466.7K on TikTok, presenting in-depth camera shootouts, daily-driver durability tests, and smart home gadget reviews.`,
     stats: {
       instagramFollowers: '162K',
       youtubeSubscribers: '47.2K',
-      tiktokFollowers: '23.2K',
+      tiktokFollowers: '466.7K',
       engagementRate: '11.4%'
     },
     socialLinks: {
       instagram: 'https://www.instagram.com/rick_aqua/',
       youtube: 'https://www.youtube.com/@RickAqua',
-      tiktok: 'https://www.tiktok.com/@rick_aqua',
+      tiktok: 'https://www.tiktok.com/@rickaquaonyoutube',
       twitter: 'https://x.com/true_rick_aqua'
     }
   },
@@ -757,11 +757,11 @@ His YouTube channel (@RickAqua) hosts over 606 meticulously crafted videos with 
       year: '2024',
       description: 'Awarded at the Ghana Creators Festival / Creators Awards Ghana for outstanding digital literacy advocacy and short-form tech tutorials.'
     },
-    profileArticle: `Desmond Ofori Appiah, recognized professionally as Dessy Ocean, has unlocked viral success through short-form educational tech content. By distilling complex software features, hidden smartphone settings, and artificial intelligence prompts into engaging reels, Dessy has amassed over 293.2K followers on TikTok (@dessy_ocean, with 5.6M+ likes), 156K on Instagram, 9.29K on YouTube (852 videos), and 5K on X.
+    profileArticle: `Desmond Ofori Appiah, recognized professionally as Dessy Ocean, has unlocked viral success through short-form educational tech content. By distilling complex software features, hidden smartphone settings, and artificial intelligence prompts into engaging reels, Dessy has amassed over 292.6K followers on TikTok (@dessy_ocean, with 5.6M+ likes), 156K on Instagram, 9.29K on YouTube (852 videos), and 5K on X.
 
 In recognition of his impactful digital presence, Meta selected Dessy Ocean in May 2024 to spearhead and promote Meta's AI technologies and tools across Ghana, cementing his role as a trusted digital literacy ambassador and speaker at the Ghana Media Tech Expo and Tech in Ghana Conference.`,
     stats: {
-      tiktokFollowers: '293.2K',
+      tiktokFollowers: '292.6K',
       instagramFollowers: '156K',
       youtubeSubscribers: '9.29K',
       twitterFollowers: '5K',
@@ -795,10 +795,10 @@ In recognition of his impactful digital presence, Meta selected Dessy Ocean in M
     },
     profileArticle: `Wazz is the co-creator and dynamic co-host of Bytes Unlocked (@BYTESUNLOCKED), one of Ghana's most engaging collaborative tech YouTube channels, operated alongside fellow creator Delppy.
 
-With 571 published videos and over 3.04 million collective views on YouTube (18.3K subscribers), alongside 480,000 followers on Instagram (@onetruewazz) and 85,600 on TikTok (@wazzhimself), Wazz breaks down honest smartphone durability tests, foldable screens, audio earbuds, and day-to-day gadget reliability with unmatched authenticity.`,
+With 571 published videos and over 3.04 million collective views on YouTube (18.3K subscribers), alongside 480,000 followers on Instagram (@onetruewazz) and 86,200 on TikTok (@wazzhimself), Wazz breaks down honest smartphone durability tests, foldable screens, audio earbuds, and day-to-day gadget reliability with unmatched authenticity.`,
     stats: {
       instagramFollowers: '480K',
-      tiktokFollowers: '85.6K',
+      tiktokFollowers: '86.2K',
       youtubeSubscribers: '18.3K',
       engagementRate: '10.3%'
     },
@@ -812,7 +812,7 @@ With 571 published videos and over 3.04 million collective views on YouTube (18.
     id: 'clifford-scott',
     name: 'Clifford Scott (CoolTechie)',
     realName: 'Clifford Scott',
-    handle: '@cliffordscott_',
+    handle: '@lordscott999',
     platform: 'TikTok',
     category: 'Tech & Culture',
     status: 'Established',
@@ -821,7 +821,7 @@ With 571 published videos and over 3.04 million collective views on YouTube (18.
     bannerImage: 'https://i.ytimg.com/vi/OJSwJ_RWIbA/hqdefault.jpg',
     coverImage: 'https://i.ytimg.com/vi/OJSwJ_RWIbA/hqdefault.jpg',
     articleBodyImage: 'https://i.ytimg.com/vi/ZUFAhmnDN0A/hqdefault.jpg',
-    bio: 'Clifford Scott (CoolTechie) began recording tech explainers in Junior High School with a borrowed phone, monetized his YouTube in under a year, and built over 150K TikTok followers.',
+    bio: 'Clifford Scott (CoolTechie) began recording tech explainers in Junior High School with a borrowed phone, monetized his YouTube in under a year, and built over 148K TikTok followers.',
     award: {
       title: 'Tech Education Creator of the Year',
       year: '2025',
@@ -829,16 +829,16 @@ With 571 published videos and over 3.04 million collective views on YouTube (18.
     },
     profileArticle: `Clifford Scott, famously known as CoolTechie, embodies the inspiring resilience of Ghana's young digital creator economy. Starting his journey in Junior High School using a borrowed smartphone, Clifford taught himself video editing and tech communication, successfully monetizing his YouTube channel within twelve months.
 
-When an unexpected platform ban wiped out his initial account, he rebounded by building a brand-new TikTok presence (@cliffordscott_) to over 150,000 followers and growing his YouTube channel (@CliffordScott) to 46,400 subscribers (with 246 videos and 5.21M+ views), alongside 34,700 on Instagram. Today, his practical tutorials on software tools, PC setups, and creator workflows empower students across the continent.`,
+When an unexpected platform ban wiped out his initial account, he rebounded by building a brand-new TikTok presence (@lordscott999) to over 148,000 followers and growing his YouTube channel (@CliffordScott.) to 46,400 subscribers (with 246 videos and 5.21M+ views), alongside 34,700 on Instagram. Today, his practical tutorials on software tools, PC setups, and creator workflows empower students across the continent.`,
     stats: {
-      tiktokFollowers: '150K',
+      tiktokFollowers: '148.3K',
       youtubeSubscribers: '46.4K',
       instagramFollowers: '34.7K',
       engagementRate: '9.8%'
     },
     socialLinks: {
-      tiktok: 'https://www.tiktok.com/@cliffordscott_',
-      youtube: 'https://www.youtube.com/@CliffordScott',
+      tiktok: 'https://www.tiktok.com/@lordscott999',
+      youtube: 'https://www.youtube.com/@CliffordScott.',
       instagram: 'https://www.instagram.com/cliffordscott_/'
     }
   },
