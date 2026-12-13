@@ -138,9 +138,14 @@ function buildCreatorSeo(creator: ContentCreator, baseUrl: string): RouteSeoData
   const canonicalUrl = `${cleanBase}/creator/${creator.id}`;
   const ogImage = toAbsoluteUrl(creator.bannerImage || creator.avatar, cleanBase);
   const displayName = formatCreatorLabel(creator);
-  const title = `${displayName} — ${creator.handle} | GhPulse`;
+  const title = `${displayName} (${creator.handle}) — Ghana ${creator.category} Creator | GhPulse`;
+  const reach = [
+    creator.stats.tiktokFollowers ? `${creator.stats.tiktokFollowers} TikTok followers` : '',
+    creator.stats.youtubeSubscribers ? `${creator.stats.youtubeSubscribers} YouTube subscribers` : '',
+    creator.stats.instagramFollowers ? `${creator.stats.instagramFollowers} Instagram followers` : '',
+  ].filter(Boolean).join(', ');
   const description = trimMetaDescription(
-    `${displayName} (${creator.handle}) — ${creator.category} creator in Ghana (${creator.subscribers}). ${creator.bio}`,
+    `Follow ${displayName} (${creator.handle}), a Ghanaian ${creator.category.toLowerCase()} creator${reach ? ` with ${reach}` : ''}. ${creator.bio}`,
     160
   );
 
