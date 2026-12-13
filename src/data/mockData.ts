@@ -564,9 +564,9 @@ Source attribution: Graphic Online (November 24, 2026).`,
     summary: 'Ghanaian tech influencers including Delppy, Rick Aqua, Dessy Ocean, Wazz, Clifford Scott, and Mr Martei are driving mass digital literacy and gadget literacy across West Africa.',
     content: `ACCRA — Ghana's technology ecosystem is experiencing an unprecedented surge in digital content creation, propelled by a dynamic cohort of tech reviewers, hardware testers, and product creators who demystify technology for millions across the continent.
 
-Leading the movement is [Delppy](/creator/delppy) (Emmanuel Obuobi Fianko, @delppy1_), whose 294K TikTok and 231K Instagram followers turn to him for cybersecurity education, real-world smartphone benchmarks, and AI tools. Alongside Delppy is [Wazz](/creator/wazz) (@onetruewazz, 480K on Instagram and 86.2K on TikTok), with whom he co-hosts the acclaimed YouTube tech show Bytes Unlocked (@BYTESUNLOCKED, 18.3K subscribers).
+Leading the movement is [Delppy](/creator/delppy) (Emmanuel Obuobi Fianko, @delppy1_), whose 294K TikTok and 231K Instagram followers turn to him for cybersecurity education, real-world smartphone benchmarks, and AI tools. Alongside Delppy is [Wazz](/creator/wazz) (@wazzhimself, 88.8K on Instagram and 86.2K on TikTok), with whom he co-hosts the acclaimed YouTube tech show Bytes Unlocked (@BYTESUNLOCKED, 18.6K subscribers).
 
-Visual aesthetics and cinematic production are championed by [Rick Aqua](/creator/rick-aqua) (Patrick Acquah, @rick_aqua), whose crisp smartphone shootouts reach 162K Instagram followers, 47.2K YouTube subscribers (with over 11.16 million total views), and 466.7K on TikTok. Meanwhile, [Dessy Ocean](/creator/dessy-ocean) (Desmond Ofori Appiah, @dessy_ocean) commands 292.6K TikTok followers and 156K on Instagram, having been selected by Meta in May 2024 to promote Meta's AI technologies in Ghana.
+Visual aesthetics and cinematic production are championed by [Rick Aqua](/creator/rick-aqua) (Patrick Acquah, @rick_aqua), whose crisp smartphone shootouts reach 162K Instagram followers, 47.2K YouTube subscribers (with over 11.16 million total views), and 466.7K on TikTok. Meanwhile, [Dessy Ocean](/creator/dessy-ocean) (Desmond Ofori Appiah, @dessy_ocean) commands 292.6K TikTok followers and 155K on Instagram, having been selected by Meta in May 2024 to promote Meta's AI technologies in Ghana.
 
 Younger creators are also making monumental strides: [Clifford Scott](/creator/clifford-scott) (@lordscott999), known as CoolTechie, has built a following of 148K on TikTok and 46.4K on YouTube with student-friendly software guides and desk setup inspiration. Bridging local language gaps, [Kwabena Boateng](/creator/selorm-tech) of Tech In Twi (@TechInTwi) educates 190,000 YouTube subscribers and 146,000+ Facebook followers in the Twi language.
 
@@ -676,7 +676,7 @@ In addition to Plexlink and Lumen Studios, Mr Martei developed the widely used "
     platform: 'TikTok',
     category: 'Tech & Culture',
     status: 'Established',
-    subscribers: '570K+ Combined Reach',
+    subscribers: '540K+ Combined Reach',
     avatar: 'https://diglancers.com/wp-content/uploads/2026/03/7wket4-compressed-300x300.jpg',
     bannerImage: 'https://delppy.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-04-at-09.50.07-2-390x220.jpeg',
     coverImage: 'https://delppy.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-04-at-09.50.07-2-390x220.jpeg',
@@ -689,11 +689,11 @@ In addition to Plexlink and Lumen Studios, Mr Martei developed the widely used "
     },
     profileArticle: `Emmanuel Obuobi Fianko, widely known across Africa as Delppy, is a leading Ghanaian technology content creator, cybersecurity educator, AI advocate, and digital strategist. He is the founder of the tech news portal Delppy.com and co-host of the popular Bytes Unlocked YouTube channel alongside Wazz.
 
-Delppy commands a combined reach of over 570K+ tech enthusiasts, including 294K followers on his primary TikTok account (@delppy1_) alongside 27.9K on his secondary account (@delppy_), 231K followers on Instagram, and 18.3K subscribers on Bytes Unlocked. A featured speaker at the Pan-African AI Summit, Delppy delivers real-world performance tests and cybersecurity advice tailored to African power and network environments.`,
+Delppy commands a combined reach of over 540K+ tech enthusiasts, including 294K followers on his primary TikTok account (@delppy1_) alongside 27.9K on his secondary account (@delppy_), 231K followers on Instagram, and 18.6K subscribers on Bytes Unlocked. A featured speaker at the Pan-African AI Summit, Delppy delivers real-world performance tests and cybersecurity advice tailored to African power and network environments.`,
     stats: {
       tiktokFollowers: '294K',
       instagramFollowers: '231K',
-      youtubeSubscribers: '18.3K',
+      youtubeSubscribers: '18.6K',
       engagementRate: '9.6%'
     },
     socialLinks: {
@@ -711,7 +711,7 @@ Delppy commands a combined reach of over 570K+ tech enthusiasts, including 294K 
     platform: 'Instagram',
     category: 'Tech & Culture',
     status: 'Established',
-    subscribers: '232K+ Combined Reach',
+    subscribers: '675K+ Combined Reach',
     avatar: 'https://yt3.googleusercontent.com/ytc/AIdro_meqDECKfl-7dl4Goxuegu3H5oD50VSYVxodINsTSj3SBI=s900-c-k-c0x00ffffff-no-rj',
     bannerImage: 'https://i.ytimg.com/vi/Lx3Qx8j_hpw/maxresdefault.jpg',
     coverImage: 'https://i.ytimg.com/vi/Lx3Qx8j_hpw/maxresdefault.jpg',
@@ -746,7 +746,7 @@ His YouTube channel (@RickAqua) hosts over 606 meticulously crafted videos with 
     platform: 'TikTok',
     category: 'Tech & Culture',
     status: 'Breakthrough',
-    subscribers: '463K+ Combined Reach',
+    subscribers: '457K+ Combined Reach',
     avatar: 'https://ghanamediatechexpo.org/wp-content/uploads/2025/11/Desmond-Ofori-Appiah-.jpg',
     bannerImage: 'https://miro.medium.com/v2/resize:fit:2400/1*8eGgWHwoWgb0DbmNpGWxfA.png',
     coverImage: 'https://miro.medium.com/v2/resize:fit:2400/1*8eGgWHwoWgb0DbmNpGWxfA.png',
@@ -757,12 +757,12 @@ His YouTube channel (@RickAqua) hosts over 606 meticulously crafted videos with 
       year: '2024',
       description: 'Awarded at the Ghana Creators Festival / Creators Awards Ghana for outstanding digital literacy advocacy and short-form tech tutorials.'
     },
-    profileArticle: `Desmond Ofori Appiah, recognized professionally as Dessy Ocean, has unlocked viral success through short-form educational tech content. By distilling complex software features, hidden smartphone settings, and artificial intelligence prompts into engaging reels, Dessy has amassed over 292.6K followers on TikTok (@dessy_ocean, with 5.6M+ likes), 156K on Instagram, 9.29K on YouTube (852 videos), and 5K on X.
+    profileArticle: `Desmond Ofori Appiah, recognized professionally as Dessy Ocean, has unlocked viral success through short-form educational tech content. By distilling complex software features, hidden smartphone settings, and artificial intelligence prompts into engaging reels, Dessy has amassed over 292.6K followers on TikTok (@dessy_ocean, with 5.6M+ likes), 155K on Instagram, 9.29K on YouTube (852 videos), and 5K on X.
 
 In recognition of his impactful digital presence, Meta selected Dessy Ocean in May 2024 to spearhead and promote Meta's AI technologies and tools across Ghana, cementing his role as a trusted digital literacy ambassador and speaker at the Ghana Media Tech Expo and Tech in Ghana Conference.`,
     stats: {
       tiktokFollowers: '292.6K',
-      instagramFollowers: '156K',
+      instagramFollowers: '155K',
       youtubeSubscribers: '9.29K',
       twitterFollowers: '5K',
       engagementRate: '14.2%'
@@ -778,16 +778,16 @@ In recognition of his impactful digital presence, Meta selected Dessy Ocean in M
     id: 'wazz',
     name: 'Wazz (Bytes Unlocked)',
     realName: 'Wazz',
-    handle: '@onetruewazz',
+    handle: '@wazzhimself',
     platform: 'Instagram',
     category: 'Tech & Culture',
     status: 'Established',
-    subscribers: '584K+ Combined Reach',
+    subscribers: '193K+ Combined Reach',
     avatar: 'https://yt3.googleusercontent.com/ytc/AIdro_n0aB7_Cr0SG7z_sCbJm6Xl_K1NCgBxTU3UqIOS1S-6-n0=s900-c-k-c0x00ffffff-no-rj',
     bannerImage: 'https://i.ytimg.com/vi/p7HfjFeo__4/maxresdefault.jpg',
     coverImage: 'https://i.ytimg.com/vi/p7HfjFeo__4/maxresdefault.jpg',
     articleBodyImage: 'https://i.ytimg.com/vi/COWaiCDcm5Y/hq720.jpg',
-    bio: 'Wazz is the co-host of Ghana\'s Bytes Unlocked tech channel alongside Delppy, specializing in short-form tech, smartphone durability, foldable devices, and audio gear content on Instagram (@onetruewazz) and TikTok (@wazzhimself).',
+    bio: 'Wazz is the co-host of Ghana\'s Bytes Unlocked tech channel alongside Delppy, specializing in short-form tech, smartphone durability, foldable devices, and audio gear content on Instagram (@wazzhimself) and TikTok (@wazzhimself).',
     award: {
       title: 'Consumer Tech Guide & Video Host Award',
       year: '2025',
@@ -795,15 +795,15 @@ In recognition of his impactful digital presence, Meta selected Dessy Ocean in M
     },
     profileArticle: `Wazz is the co-creator and dynamic co-host of Bytes Unlocked (@BYTESUNLOCKED), one of Ghana's most engaging collaborative tech YouTube channels, operated alongside fellow creator Delppy.
 
-With 571 published videos and over 3.04 million collective views on YouTube (18.3K subscribers), alongside 480,000 followers on Instagram (@onetruewazz) and 86,200 on TikTok (@wazzhimself), Wazz breaks down honest smartphone durability tests, foldable screens, audio earbuds, and day-to-day gadget reliability with unmatched authenticity.`,
+With 571 published videos and over 3.04 million collective views on YouTube (18.6K subscribers), alongside 88,800 followers on Instagram (@wazzhimself) and 86,200 on TikTok (@wazzhimself), Wazz breaks down honest smartphone durability tests, foldable screens, audio earbuds, and day-to-day gadget reliability with unmatched authenticity.`,
     stats: {
-      instagramFollowers: '480K',
+      instagramFollowers: '88.8K',
       tiktokFollowers: '86.2K',
-      youtubeSubscribers: '18.3K',
+      youtubeSubscribers: '18.6K',
       engagementRate: '10.3%'
     },
     socialLinks: {
-      instagram: 'https://www.instagram.com/onetruewazz/',
+      instagram: 'https://www.instagram.com/wazzhimself/',
       tiktok: 'https://www.tiktok.com/@wazzhimself',
       youtube: 'https://www.youtube.com/@BYTESUNLOCKED'
     }
@@ -816,7 +816,7 @@ With 571 published videos and over 3.04 million collective views on YouTube (18.
     platform: 'TikTok',
     category: 'Tech & Culture',
     status: 'Established',
-    subscribers: '231K+ Combined Reach',
+    subscribers: '229K+ Combined Reach',
     avatar: 'https://labarijournal.com/wp-content/uploads/2025/12/Screenshot-2025-12-17-at-1.26.36-PM-632x1024.png',
     bannerImage: 'https://i.ytimg.com/vi/OJSwJ_RWIbA/hqdefault.jpg',
     coverImage: 'https://i.ytimg.com/vi/OJSwJ_RWIbA/hqdefault.jpg',
@@ -829,11 +829,11 @@ With 571 published videos and over 3.04 million collective views on YouTube (18.
     },
     profileArticle: `Clifford Scott, famously known as CoolTechie, embodies the inspiring resilience of Ghana's young digital creator economy. Starting his journey in Junior High School using a borrowed smartphone, Clifford taught himself video editing and tech communication, successfully monetizing his YouTube channel within twelve months.
 
-When an unexpected platform ban wiped out his initial account, he rebounded by building a brand-new TikTok presence (@lordscott999) to over 148,000 followers and growing his YouTube channel (@CliffordScott.) to 46,400 subscribers (with 246 videos and 5.21M+ views), alongside 34,700 on Instagram. Today, his practical tutorials on software tools, PC setups, and creator workflows empower students across the continent.`,
+When an unexpected platform ban wiped out his initial account, he rebounded by building a brand-new TikTok presence (@lordscott999) to over 148,000 followers and growing his YouTube channel (@CliffordScott.) to 46,400 subscribers (with 246 videos and 5.21M+ views), alongside 34,400 on Instagram. Today, his practical tutorials on software tools, PC setups, and creator workflows empower students across the continent.`,
     stats: {
       tiktokFollowers: '148.3K',
       youtubeSubscribers: '46.4K',
-      instagramFollowers: '34.7K',
+      instagramFollowers: '34.4K',
       engagementRate: '9.8%'
     },
     socialLinks: {
@@ -1173,6 +1173,29 @@ On November 21, 2026, Chef Abbys was honoured with the prestigious Young Achieve
       tiktok: 'https://www.tiktok.com/@nahnah_yaw',
       website: 'https://linktr.ee/nahnah_Yahw'
     }
+  },
+  {
+    id: 'bomzydget',
+    name: 'Bomzydget (Prosper Dougoli)',
+    realName: 'Prosper Dougoli',
+    handle: '@bomzydget',
+    platform: 'Multi-Platform',
+    category: 'Tech & Culture',
+    status: 'Established',
+    subscribers: '243K+ Combined Reach',
+    avatar: '',
+    bannerImage: '',
+    articleBodyImage: '',
+    bio: 'Prosper Dougoli, known online as Bomzydget, is a Ghanaian tech, lifestyle, and finance creator telling stories with tech on TikTok and Instagram.',
+    profileArticle: `Prosper Dougoli, known online as Bomzydget (@bomzydget), is a Ghanaian creator covering tech, lifestyle, and finance. His TikTok profile shows 156.9K followers and 1.5M likes, and his Instagram profile shows 87K followers.`,
+    stats: {
+      tiktokFollowers: '156.9K',
+      instagramFollowers: '87K'
+    },
+    socialLinks: {
+      tiktok: 'https://www.tiktok.com/@bomzydget',
+      instagram: 'https://www.instagram.com/bomzydget/'
+    }
   }
 ];
 
@@ -1257,7 +1280,7 @@ The ZedTech conversation also explored how Ghanaian creators can balance technic
     summary: 'Tech educator and Bytes Unlocked co-host Delppy (Emmanuel Obuobi Fianko) spoke at the Pan-African AI Summit on equipping everyday smartphone users with practical AI skills and cybersecurity awareness.',
     content: `ACCRA — At the Pan-African AI Summit in Accra, Ghanaian technology educator [Delppy](/creator/delppy) (Emmanuel Obuobi Fianko) joined regional AI researchers and policy leaders to examine how artificial intelligence reaches everyday consumers outside corporate boardrooms.
 
-Drawing on insights from his 570K+ combined community across TikTok, Instagram, and the Bytes Unlocked YouTube channel, Delppy demonstrated why localized tech education is critical as AI tools become embedded in mobile banking, messaging apps, and consumer smartphones.
+Drawing on insights from his 540K+ combined community across TikTok, Instagram, and the Bytes Unlocked YouTube channel, Delppy demonstrated why localized tech education is critical as AI tools become embedded in mobile banking, messaging apps, and consumer smartphones.
 
 He underscored the parallel need for strong digital hygiene—educating creators and everyday citizens on spotting AI-enabled phishing attempts, securing multi-factor authentication, and evaluating consumer hardware honestly.`,
     keyTakeaways: [
