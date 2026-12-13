@@ -152,12 +152,14 @@ export const CreatorsHub: React.FC<CreatorsHubProps> = ({ creators, onSelectCrea
                   </div>
 
                   {/* Award Badge preview */}
-                  <div className="bg-amber-50 border border-amber-200 p-2.5 rounded flex items-start space-x-2">
-                    <Award className="w-4 h-4 text-amber-600 shrink-0 mt-0.5" />
-                    <span className="text-xs font-serif font-bold text-amber-900 leading-snug line-clamp-2">
-                      {creator.award.title} ({creator.award.year})
-                    </span>
-                  </div>
+                  {creator.award && (
+                    <div className="bg-amber-50 border border-amber-200 p-2.5 rounded flex items-start space-x-2">
+                      <Award className="w-4 h-4 text-amber-600 shrink-0 mt-0.5" />
+                      <span className="text-xs font-serif font-bold text-amber-900 leading-snug line-clamp-2">
+                        {creator.award.title} ({creator.award.year})
+                      </span>
+                    </div>
+                  )}
 
                   <p className="text-xs text-slate-600 line-clamp-2 leading-relaxed">
                     {creator.bio}

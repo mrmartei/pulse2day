@@ -38,7 +38,7 @@ export interface ContentCreator {
   coverImage?: string;
   articleBodyImage: string;
   bio: string;
-  award: {
+  award?: {
     title: string;
     year: string;
     description: string;
