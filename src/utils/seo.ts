@@ -188,7 +188,7 @@ function buildCreatorSeo(creator: ContentCreator, baseUrl: string): RouteSeoData
               ? 'Founder & CEO of Lumen Studios, Founder of Plexlink, Software Engineer & Tech Content Creator'
               : `Digital Content Creator (${creator.category})`,
           nationality: 'Ghanaian',
-          award: `${creator.award.title} (${creator.award.year})`,
+          ...(creator.award ? { award: `${creator.award.title} (${creator.award.year})` } : {}),
           url: canonicalUrl,
           sameAs: sameAsLinks,
         },
@@ -260,11 +260,15 @@ function buildCreatorSeo(creator: ContentCreator, baseUrl: string): RouteSeoData
       <h1>${escapeHtml(creator.name)}</h1>
       <p>Real Name: ${escapeHtml(creator.realName)} | Handle: ${escapeHtml(creator.handle)} | Category: ${escapeHtml(creator.category)} | Primary Platform: ${escapeHtml(creator.platform)} | Reach: ${escapeHtml(creator.subscribers)}</p>
       <img src="${escapeHtml(toAbsoluteUrl(creator.avatar, cleanBase))}" alt="${escapeHtml(creator.name)}" />
-      <section>
+      ${
+        creator.award
+          ? `<section>
         <h2>Official Industry Award (${escapeHtml(creator.award.year)})</h2>
         <h3>${escapeHtml(creator.award.title)}</h3>
         <p>${escapeHtml(creator.award.description)}</p>
-      </section>
+      </section>`
+          : ''
+      }
       <section>
         <h2>Profile &amp; Career Journey: ${escapeHtml(creator.name)}</h2>
         <p>${escapeHtml(creator.profileArticle)}</p>
@@ -514,7 +518,7 @@ function buildCreatorsHubSeo(baseUrl: string): RouteSeoData {
   const cardsHtml = CONTENT_CREATORS.map(
     (c) => `<article>
       <h2><a href="/creator/${escapeHtml(c.id)}">${escapeHtml(formatCreatorLabel(c))}</a></h2>
-      <p>${escapeHtml(c.handle)} | ${escapeHtml(c.category)} | ${escapeHtml(c.subscribers)} | ${escapeHtml(c.award.title)} (${escapeHtml(c.award.year)})</p>
+      <p>${escapeHtml(c.handle)} | ${escapeHtml(c.category)} | ${escapeHtml(c.subscribers)}${c.award ? ` | ${escapeHtml(c.award.title)} (${escapeHtml(c.award.year)})` : ''}</p>
       <p>${escapeHtml(c.bio)}</p>
     </article>`
   ).join('\n');
