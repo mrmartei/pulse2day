@@ -115,16 +115,18 @@ export const CreatorDetailView: React.FC<CreatorDetailViewProps> = ({ creator, p
           )}
 
           {/* Niche Award Showcase Box */}
-          <div className="bg-gradient-to-r from-amber-50 to-orange-50 border border-amber-200/80 p-6 rounded-lg space-y-2">
-            <div className="flex items-center space-x-2 text-amber-800 text-xs font-bold uppercase tracking-wider">
-              <Award className="w-4 h-4 text-amber-600" />
-              <span>Official Industry Award ({creator.award.year})</span>
+          {creator.award && (
+            <div className="bg-gradient-to-r from-amber-50 to-orange-50 border border-amber-200/80 p-6 rounded-lg space-y-2">
+              <div className="flex items-center space-x-2 text-amber-800 text-xs font-bold uppercase tracking-wider">
+                <Award className="w-4 h-4 text-amber-600" />
+                <span>Official Industry Award ({creator.award.year})</span>
+              </div>
+              <h2 className="font-serif font-bold text-lg text-slate-900">{creator.award.title}</h2>
+              <p className="text-sm text-slate-700 leading-relaxed font-sans">
+                {creator.award.description}
+              </p>
             </div>
-            <h2 className="font-serif font-bold text-lg text-slate-900">{creator.award.title}</h2>
-            <p className="text-sm text-slate-700 leading-relaxed font-sans">
-              {creator.award.description}
-            </p>
-          </div>
+          )}
 
           {/* Profile Article Body */}
           <div className="space-y-6">

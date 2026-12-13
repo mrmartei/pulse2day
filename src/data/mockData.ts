@@ -639,11 +639,6 @@ export const CONTENT_CREATORS: ContentCreator[] = [
     coverImage: 'https://i.ytimg.com/vi/ta_-_bIYqQc/hqdefault.jpg',
     articleBodyImage: 'https://i.ytimg.com/vi/Tq2eQiG1It0/hqdefault.jpg',
     bio: 'Justice Martei Mamah, known online as Mr Martei, is a Ghanaian software engineer, tech creator, Founder & CEO of Lumen Studios, and Founder of Plexlink (https://www.plexlink.site/). With a 41.4K+ combined reach across Instagram (@mr.marteii primary & @mr.martei secondary), TikTok, Snapchat, Facebook, and YouTube, he partners with brands like Oraimo Ghana, Syinix Ghana, QCY Ghana, Wolevo, Numero eSIM, and Bisame App.',
-    award: {
-      title: 'Digital Product Founder & Tech Innovator of the Year (unverified)',
-      year: '2026',
-      description: 'Awarded by Ghana Digital Innovation Awards for pioneering Plexlink and leading Lumen Studios, bringing smart NFC contactless networking and creative digital engineering to African professionals.'
-    },
     profileArticle: `Justice Martei Mamah, known online as Mr Martei, is a Ghanaian software engineer, web developer, tech creator, Founder & CEO of Lumen Studios, and Founder of Plexlink (https://www.plexlink.site/). With an engaged network of 41.4K+ combined followers across primary Instagram (@mr.marteii with 16.4K followers), TikTok (@mr.martei with 9.1K followers), secondary Instagram (@mr.martei with 7.4K followers), Snapchat (6K followers), Facebook (2.4K followers), and YouTube (@mr.martei with 142 subscribers), Mr Martei is redefining personal branding and digital utility in West Africa.
 
 As Founder & CEO of Lumen Studios, he leads creative digital media production and software product development, while his flagship venture Plexlink eliminates the friction of traditional paper business cards at conferences and business gatherings—enabling professionals to share comprehensive contact cards, portfolios, and social profiles with a single NFC tap on any smartphone.
